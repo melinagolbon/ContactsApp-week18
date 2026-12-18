@@ -1,0 +1,14 @@
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.invalid {
+  border-color: #dc2626 !important;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 1.2rem;
+  margin: 4px 0 0;
+}
